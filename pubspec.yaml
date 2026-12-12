@@ -1,0 +1,19 @@
+name: free_ghost_x
+description: Local APK and DEX static analyzer
+publish_to: 'none'
+version: 2.0.0+2
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  archive: ^4.0.2
+  file_picker: ^10.3.3
+  share_plus: ^11.0.0
+  xml: ^6.5.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
